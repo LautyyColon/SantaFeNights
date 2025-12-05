@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="shortcut icon" href="./img/logo/web-app-manifest-192x192.png" type="image/x-icon">
+    <!-- Added Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Santa Fe Nights - Descubre la vida nocturna</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="./img/logo.png" alt="Santa Fe Nights Logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#mapa">Mapa</a></li>
+                    <li><a href="#categorias">Lugares</a></li>
+                    <li><a href="#categorias">Categorías</a></li>
+                    <li><a href="sobrenosotros.html">Sobre Nosotros</a></li>
+                    <!-- Added link to organizers panel -->
+                    <li><a href="panel-organizadores.html">Panel Organizadores</a></li>
+                </ul>
+            </nav>
+            <div class="boton-acceso">
+                <a href="#" class="btn btn-login">Iniciar Sesión</a>
+                <a href="#" class="btn btn-registro">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Descubre los mejores lugares de Santa Fe</h1>
+                <p>Bares, restaurantes y boliches para disfrutar en la capital santafesina.</p>
+                
+                <div class="search-container">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Buscar lugares o categorías...">
+                        <button type="button" aria-label="Buscar">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section id="mapa" class="mapa-section">
+            <div class="container">
+                <h2>Explora Santa Fe</h2>
+                <div class="mapa-container">
+                    <iframe 
+                        src="https://www.google.com/maps/d/embed?mid=1VJj-hIe_ZvaXzAn4VTCpnU-YUqSvKSs&ehbc=2E312F" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias" class="categorias-section">
+            <div class="container">
+                <h2>Categorías Populares</h2>
+                <div class="categorias-grid">
+                    <div class="categoria-card cat-restaurantes">
+                        <div class="categoria-content">
+                            <h3>Restaurantes</h3>
+                            <p>Los mejores sabores de la ciudad</p>
+                            <span class="categoria-count">25+ lugares</span>
+                        </div>
+                    </div>
+
+                    <div class="categoria-card cat-bares">
+                        <div class="categoria-content">
+                            <h3>Bares</h3>
+                            <p>Ambiente único para cada momento</p>
+                            <span class="categoria-count">18+ lugares</span>
+                        </div>
+                    </div>
+
+                    <div class="categoria-card cat-boliches">
+                        <div class="categoria-content">
+                            <h3>Boliches</h3>
+                            <p>La mejor música y diversión nocturna</p>
+                            <span class="categoria-count">12+ lugares</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>¿Tenés un local en Santa Fe?</h2>
+                    <p>Registrá tu negocio en nuestra plataforma y llegá a miles de potenciales clientes que buscan lugares como el tuyo.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="#" class="btn btn-primary">Registrar negocio</a>
+                        <a href="#" class="btn btn-secondary">Conocer más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="./img/logo.png" alt="Santa Fe Nights">
+                    <p>Descubrí los mejores lugares para disfrutar en Santa Fe, Argentina</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="devicon-facebook-plain"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="devicon-twitter-original"></i></a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-4.358-.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#mapa">Mapa</a></li>
+                            <li><a href="#categorias">Lugares</a></li>
+                            <li><a href="sobrenosotros.html">Sobre Nosotros</a></li>
+                            <li><a href="panel-organizadores.html">Panel Organizadores</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Para Negocios</h4>
+                        <ul>
+                            <li><a href="#">Registrar negocio</a></li>
+                            <li><a href="#">Preguntas frecuentes</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li><a href="#">Contacto</a></li>
+                            <li><a href="#">Soporte</a></li>
+                            <li><a href="#">Términos de uso</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Santa Fe Nights. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <h2>Iniciar Sesión</h2>
+            <form id="login-form">
+                <div class="input-group">
+                    <input type="text" id="email" placeholder="Usuario o correo" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Contraseña" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Ingresar</button>
+                <p class="modal-footer">¿No tenés cuenta? <a href="#" id="show-register">Registrate aquí</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Registro de Usuario -->
+    <div id="user-register-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <h2>Crear Cuenta</h2>
+            <form id="user-register-form">
+                <div class="input-group">
+                    <input type="text" id="user-name" placeholder="Nombre completo" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="user-email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="user-password" placeholder="Contraseña" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="user-password-confirm" placeholder="Confirmar contraseña" required>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="user-terms" required>
+                    <label for="user-terms">Acepto los <a href="#" target="_blank">términos y condiciones</a></label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Crear Cuenta</button>
+                <p class="modal-footer">¿Ya tenés cuenta? <a href="#" id="show-login">Iniciá sesión aquí</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Registro de Negocio -->
+    <div id="business-register-modal" class="modal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <h2>Registrar tu Negocio</h2>
+            <p class="modal-subtitle">Completá la información de tu local para aparecer en nuestro mapa</p>
+            
+            <form id="business-register-form">
+                <div class="form-section">
+                    <h3>Información Básica</h3>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-name">Nombre del negocio *</label>
+                            <input type="text" id="business-name" placeholder="Ej: Bar El Molino" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="business-category">Rubro *</label>
+                            <select id="business-category" required>
+                                <option value="">Seleccionar rubro</option>
+                                <option value="restaurante">Restaurante</option>
+                                <option value="bar">Bar</option>
+                                <option value="boliche">Boliche</option>
+                                <option value="cafe">Café</option>
+                                <option value="pub">Pub</option>
+                                <option value="parrilla">Parrilla</option>
+                                <option value="pizzeria">Pizzería</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="business-description">Descripción</label>
+                        <textarea id="business-description" placeholder="Contanos sobre tu negocio, ambiente, especialidades..." rows="3"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Ubicación</h3>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-country">País *</label>
+                            <input type="text" id="business-country" value="Argentina" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="business-province">Provincia *</label>
+                            <input type="text" id="business-province" value="Santa Fe" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-city">Ciudad *</label>
+                            <input type="text" id="business-city" value="Santa Fe" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="business-postal">Código Postal</label>
+                            <input type="text" id="business-postal" placeholder="3000">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="business-address">Dirección *</label>
+                        <input type="text" id="business-address" placeholder="Ej: San Martín 1234" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Horarios</h3>
+                    <div class="input-group">
+                        <label for="business-hours">Horarios de atención *</label>
+                        <input type="text" id="business-hours" placeholder="Ej: Lun-Dom 20:00 a 03:00" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Datos de Contacto</h3>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-phone">Teléfono *</label>
+                            <input type="tel" id="business-phone" placeholder="Ej: 342-4567890" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="business-email">Email *</label>
+                            <input type="email" id="business-email" placeholder="contacto@tunegocio.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-website">Sitio Web</label>
+                            <input type="url" id="business-website" placeholder="https://www.tunegocio.com">
+                        </div>
+                        <div class="input-group">
+                            <label for="business-instagram">Instagram</label>
+                            <input type="text" id="business-instagram" placeholder="@tunegocio">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="business-facebook">Facebook</label>
+                            <input type="text" id="business-facebook" placeholder="facebook.com/tunegocio">
+                        </div>
+                        <div class="input-group">
+                            <label for="business-whatsapp">WhatsApp</label>
+                            <input type="tel" id="business-whatsapp" placeholder="549342XXXXXXX">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Video de Verificación *</h3>
+                    <p class="form-help">Subí un video que muestre la fachada del lugar, el ingreso, herramientas utilizadas, zona de trabajo y acceso a zona exclusiva del dueño para verificar la legitimidad del negocio.</p>
+                    <div class="input-group">
+                        <label for="business-video">Video de verificación *</label>
+                        <input type="file" id="business-video" accept="video/*" required>
+                        <small>Formatos aceptados: MP4, MOV, AVI. Máximo 50MB.</small>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="business-terms" required>
+                        <label for="business-terms">Acepto los <a href="#" target="_blank">términos y condiciones</a> y confirmo que soy el propietario o tengo autorización para registrar este negocio *</label>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-business-register">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Registrar Negocio</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

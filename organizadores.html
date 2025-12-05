@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./img/logo/web-app-manifest-192x192.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Panel de Organizadores - Santa Fe Nights</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="./img/logo.png" alt="Santa Fe Nights Logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#mapa">Mapa</a></li>
+                    <li><a href="index.html#categorias">Categorías</a></li>
+                    <li><a href="sobrenosotros.html">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+            <div class="boton-acceso">
+                <button class="btn btn-login" id="logout-btn">Cerrar Sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="organizers-panel">
+        <div class="container">
+            <div class="panel-header">
+                <h1>Panel de Organizadores</h1>
+                <p>Gestiona tus eventos y lugares en Santa Fe Nights</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3 id="total-events">0</h3>
+                        <p>Total de Eventos</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3 id="active-events">0</h3>
+                        <p>Eventos Activos</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <div class="stat-content">
+                        <h3 id="total-categories">3</h3>
+                        <p>Categorías</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel-actions">
+                <button class="btn btn-primary" id="create-event-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Crear Nuevo Evento
+                </button>
+            </div>
+
+            <div class="events-section">
+                <h2>Mis Eventos</h2>
+                <div class="events-grid" id="events-container">
+                    <!-- Events will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal para Crear/Editar Evento -->
+    <div id="event-modal" class="modal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <h2 id="modal-title">Crear Nuevo Evento</h2>
+            
+            <form id="event-form">
+                <div class="form-section">
+                    <h3>Información del Evento</h3>
+                    <div class="input-group">
+                        <label for="event-title">Título del Evento *</label>
+                        <input type="text" id="event-title" placeholder="Ej: Noche de Jazz en vivo" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="event-description">Descripción *</label>
+                        <textarea id="event-description" placeholder="Describe tu evento..." rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="event-category">Categoría *</label>
+                            <select id="event-category" required>
+                                <option value="">Seleccionar categoría</option>
+                                <option value="Restaurante">Restaurante</option>
+                                <option value="Bar">Bar</option>
+                                <option value="Boliche">Boliche</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="event-date">Fecha *</label>
+                            <input type="date" id="event-date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="event-location">Ubicación *</label>
+                            <input type="text" id="event-location" placeholder="Ej: San Martín 1234" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="event-price">Precio de Entrada</label>
+                            <input type="text" id="event-price" placeholder="Ej: $5000 o Gratis">
+                        </div>
+                    </div>
+                </div>
+
+                <input type="hidden" id="event-id">
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-event">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar Evento</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
